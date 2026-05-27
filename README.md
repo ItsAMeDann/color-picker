@@ -5,6 +5,7 @@ Dibuat oleh:
 - NPM: 140810240055
 - Dibantu oleh Antigravity and Gemini
 ---
+![Web Application Mockup](mockup.png)
 Sebuah website interaktif berbasis **Streamlit (Python)** untuk mengidentifikasi dan membuat palet warna dominan dari sebuah gambar menggunakan algoritma **K-Means Clustering** (Unsupervised Machine Learning). 
 
 Proyek ini dibuat untuk memenuhi tugas Praktikum AI topik clustering.
